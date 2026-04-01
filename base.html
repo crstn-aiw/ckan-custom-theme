@@ -1,0 +1,26 @@
+{% ckan_extends %}
+
+{% block meta %}
+  <meta charset="utf-8" />
+    <!-- These tags are missing in our base.html -->
+    <meta name="csrf_field_name" content="{{ g.csrf_field_name }}" />
+    <meta name="{{ g.csrf_field_name }}" content="{{ csrf_token() }}" />
+    <!-- These tags are missing in our base.html -->
+  <meta name="generator" content="ckan" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+{% endblock %}
+
+
+{% block custom_styles %}
+
+  {{ super() }}
+
+{% endblock %}
+
+
+{% block scripts %}
+
+  {{ super() }}
+
+{% endblock %}
